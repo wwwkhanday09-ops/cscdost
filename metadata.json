@@ -1,0 +1,6 @@
+{
+  "name": "CSC DOST - Common Services Centre",
+  "description": "Digital Application & Appointment Desk, Sarkari Job Bulletins, and E-Services Directory for Digital India",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
